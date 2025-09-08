@@ -40,8 +40,6 @@ contract OnFuseSwap {
 
         require(tokenA.balanceOf(sender) >= _amount, "Not enough TokenA to swap");
 
-        require(tokenA.approve(sender, address(this), _amount));
-
 
         uint swapped_ = _amount * rate;
 
@@ -59,7 +57,6 @@ contract OnFuseSwap {
 
         require(tokenA.balanceOf(sender) >= _amount, "Not enough TokenB to swap");
 
-        require(tokenA.approve(sender, address(this), _amount));
 
         uint swapped_ = _amount * rate;
     

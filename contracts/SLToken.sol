@@ -79,12 +79,12 @@ contract SLToken is IERC20 {
       return spenderAllowance;
     }
 
-    function approve(address _owner, address _spender, uint256 amount) external returns(bool) {
+    function approve(address _spender, uint256 amount) external returns(bool) {
       require(_spender != address(0), "Invalid address zero detected");
-      allowances[_owner][_spender] += amount;
+      allowances[msg.sender][_spender] += amount;
 
-      emit Events.Approve(_owner, _spender, amount);
-
+      emit Events.Approve(msg.sender, _spender, amount);
+      
       return true;
     }
 

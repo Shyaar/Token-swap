@@ -2,8 +2,8 @@ import { buildModule } from "@nomicfoundation/hardhat-ignition/modules";
 
 export default buildModule("OnFuseSwap", (m) => {
 
-    const BLTAddress = "0x8E89732536553d1a65F56db00d0E50F89f4526A4";
-    const SLTAddress = "0xc2dA572062a88e1D867d562550359f65b75ffAb6";
+    const BLTAddress = "0xeF5EcddB1437A754c75538950ddE37D71CD53534";
+    const SLTAddress = "0x3D4E0438a1FC4f3c6E09151f6886CEe97C7C333A";
     
     const OnFuseSwap = m.contract("OnFuseSwap",[BLTAddress, SLTAddress]);
 
